@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | KOB LIMITED PURE WATER FACTORY</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fbff;
+color:#222;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+background:#ffffff;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.brand img{
+width:75px;
+height:75px;
+border-radius:15px;
+object-fit:cover;
+border:3px solid #0d6efd;
+}
+
+.brand-text h1{
+font-size:25px;
+color:#003c8f;
+font-weight:700;
+}
+
+.brand-text p{
+font-size:14px;
+color:#666;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+nav a{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+min-width:110px;
+padding:14px 24px;
+background:#f2f7ff;
+color:#003c8f;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+transition:.3s;
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+nav a:hover,
+nav a.active{
+background:#0d6efd;
+color:#fff;
+}
+
+/* HERO */
+
+.hero{
+padding:80px 8%;
+background:linear-gradient(135deg,#eaf4ff,#ffffff);
+text-align:center;
+}
+
+.hero h2{
+font-size:48px;
+color:#003c8f;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:850px;
+margin:auto;
+line-height:1.9;
+color:#555;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 8%;
+display:flex;
+gap:50px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.about img{
+width:100%;
+max-width:450px;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+}
+
+.content{
+flex:1;
+min-width:300px;
+}
+
+.content h2{
+font-size:38px;
+color:#003c8f;
+margin-bottom:20px;
+}
+
+.content p{
+line-height:1.9;
+margin-bottom:18px;
+color:#555;
+}
+
+/* MISSION */
+
+.mission{
+padding:80px 8%;
+background:#eef6ff;
+}
+
+.mission h2{
+text-align:center;
+font-size:38px;
+color:#003c8f;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card h3{
+color:#003c8f;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.8;
+color:#666;
+}
+
+/* FOOTER */
+
+footer{
+background:#001b44;
+color:#fff;
+padding:40px 8%;
+text-align:center;
+margin-top:60px;
+}
+
+footer p{
+line-height:1.8;
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+header{
+flex-direction:column;
+gap:20px;
+}
+
+.hero h2{
+font-size:34px;
+}
+
+.about{
+flex-direction:column;
+text-align:center;
+}
+
+.content h2,
+.mission h2{
+font-size:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="brand">
+<img src="zogo.jpg" alt="Logo">
+
+<div class="brand-text">
+<h1>KOB LIMITED</h1>
+<p>Pure Water Factory</p>
+</div>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html" class="active">About</a>
+<a href="drivers.html">Drivers</a>
+<a href="security.html">Security</a>
+<a href="account.html">Account</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>About KOB LIMITED</h2>
+
+<p>
+KOB LIMITED Pure Water Factory is committed to producing safe, clean and refreshing drinking water using advanced purification technology. Our mission is to provide quality water products with excellent customer service and dependable delivery.
+</p>
+
+</section>
+
+<section class="about">
+
+
+<div class="content">
+
+<h2>Who We Are</h2>
+
+<p>
+KOB LIMITED is a trusted producer of premium sachet and bottled drinking water. We operate under strict hygiene standards and modern purification processes to ensure every product is fresh, pure and safe for consumption.
+</p>
+
+<p>
+Our products serve homes, offices, schools, hotels, restaurants and special events. We believe every customer deserves affordable, high-quality drinking water delivered on time.
+</p>
+
+<p>
+Customer satisfaction, integrity and quality remain the foundation of everything we do.
+</p>
+
+</div>
+
+</section>
+
+<section class="mission">
+
+<h2>Our Core Values</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Our Mission</h3>
+<p>
+To provide clean, safe and affordable drinking water while maintaining the highest standards of quality and customer satisfaction.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Vision</h3>
+<p>
+To become one of Nigeria's most trusted and respected drinking water brands through excellence and innovation.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Commitment</h3>
+<p>
+We are committed to purity, professionalism, timely delivery and building long-lasting relationships with our customers.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p><strong>KOB LIMITED PURE WATER FACTORY</strong></p>
+
+<p>
+okpanam road, Asaba, Delta State<br>
+Phone: +234 9068537097<br>
+Email: okagbarekobiruoprecious2030@gmail.com
+</p>
+
+<p style="margin-top:15px;">
+© 2026 KOB LIMITED PURE WATER FACTORY. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
